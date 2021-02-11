@@ -9,7 +9,7 @@
 
 [Тест](#тест)
 
-[Важное](#важное)
+[важное](#важное)
 * [Is there a guide for installing MAS](#is-there-a-guide-for-installing-mas)
 * [What do I need to play Monika After Story](#what-do-i-need-to-play-monika-after-story)
 * [Where do I put the files for Monika After Story](#where-do-i-put-the-files-for-monika-after-story)
@@ -54,7 +54,8 @@
 
 [Other Help](#other-help)
 
-## Важное
+## важное
+ццц
 
 ### Is there a guide for installing MAS?
 [top](#frequently-asked-questions-faq)
