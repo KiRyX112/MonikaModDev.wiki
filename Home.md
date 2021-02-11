@@ -52,7 +52,7 @@
 
 [Other Help](#other-help)
 
-## Важное(https://github.com/KiRyX112/MonikaModDev/wiki#%D0%92%D0%B0%D0%B6%D0%BD%D0%BE%D0%B5)
+## Важное(#%D0%92%D0%B0%D0%B6%D0%BD%D0%BE%D0%B5)
 
 ### Is there a guide for installing MAS?
 [top](#frequently-asked-questions-faq)
