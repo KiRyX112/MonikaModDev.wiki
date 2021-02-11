@@ -52,7 +52,7 @@
 
 [Other Help](#other-help)
 
-## Installation
+## Важное
 
 ### Is there a guide for installing MAS?
 [top](#frequently-asked-questions-faq)
