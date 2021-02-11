@@ -55,7 +55,6 @@
 [Other Help](#other-help)
 
 ## важное
-ццц
 
 ### Is there a guide for installing MAS?
 [top](#frequently-asked-questions-faq)
