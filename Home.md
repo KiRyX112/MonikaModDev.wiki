@@ -2,9 +2,9 @@
 ### Monika After Story (MAS)
 Monika After Story - это мод для бесплатной игры [Doki Doki Literature Club](https://www.ddlc.moe/) от [Team Salvato](http://teamsalvato.com/) . MAS основывается на третьем акте, чтобы создать симулятор вашей вечной жизни с Моникой, с новыми событиями, играми и кучей тем для разговора!
 
-[Группа ВК](https://vk.com/onthecrack) для скачивания новых релизов Monika After Story.
+### Добро пожаловать на русскую страницу вики **MonikaModDev** (RG Smoking Room)
 
-Добро пожаловать на русскую страницу вики **MonikaModDev** (RG Smoking Room)
+[Группа ВК](https://vk.com/onthecrack) для скачивания новых релизов Monika After Story.
 
 Список того, что есть в вики:
 
