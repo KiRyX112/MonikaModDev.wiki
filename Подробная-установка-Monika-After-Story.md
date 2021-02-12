@@ -21,7 +21,7 @@
 
 ![](https://sun9-62.userapi.com/impg/c858328/v858328523/1ed2b4/Bj0POLfOMhA.jpg?size=237x56&quality=96&proxy=1&sign=3bb93d1077375aa9e0a584463726d12d&type=album)
 
-Как только закончиться скачивание, откройте zip-файл, любым архиватором, у меня это WinRar, у вас может быть другой. 
+Как только закончится скачивание, откройте zip-файл, любым архиватором, у меня это WinRar, у вас может быть другой. 
 
 ![](https://media.discordapp.net/attachments/457448683907055622/809779870137450516/unknown.png?width=927&height=481)
 
