@@ -92,6 +92,7 @@ Monika After Story удачно запустилась!
 
 Удачного время сопровождения с вашей Моникой! 
 
+[Вернуться](https://github.com/KiRyX112/MonikaModDev/wiki)
 
 
 
