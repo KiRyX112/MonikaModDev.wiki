@@ -1,6 +1,6 @@
 Добро пожаловать на русскую страницу вики **MonikaModDev** (RG Smoking Room)
 
-Для скачивания новых релизов Monika After Story, [Группа ВК](https://vk.com/onthecrack) или [Monika After Story-Group](https://vk.com/monikaafterstory)
+Для скачивания новых релизов Monika After Story, [Группа ВК](https://vk.com/onthecrack) или [Monika After Story](https://vk.com/monikaafterstory)
 
 Список того, что есть в вики:
 
