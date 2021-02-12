@@ -7,4 +7,4 @@
 
 Оказавшись внутри базового каталога, поместите в него содержимое zip-архива.
 
-[вернуться](https://github.com/KiRyX112/MonikaModDev/wiki)
+[вернуться](https://github.com/KiRyX112/MonikaModDev/wiki/Главная)
